@@ -141,3 +141,15 @@ msgstr "Configuració del Tercer - Empresa"
 msgctxt "view:party.party:"
 msgid "Companies"
 msgstr "Empreses"
+
+msgctxt "field:company.company,allowed_party:"
+msgid "Allowed Party"
+msgstr "Tercer autoritzat"
+
+msgctxt "model:ir.rule.group,name:rule_group_carrier_selection"
+msgid "Carrier Selection Company Rule"
+msgstr "Regla de selecció de transportistes per empresa"
+
+msgctxt "model:ir.rule.group,name:rule_group_sale_product_customer"
+msgid "Product Customer Company Rule"
+msgstr "Regla de clients de productes per empresa"
